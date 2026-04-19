@@ -1,0 +1,65 @@
+.navbar-dark-custom {
+  background-color: #16213e;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #0f3460;
+}
+
+.navbar-brand-icon {
+  padding: 0;
+}
+
+.nav-link-custom {
+  color: #ffffff !important;
+  font-size: 1rem;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.nav-link-custom:hover {
+  color: #61DAFB !important;
+}
+
+/* Mobile */
+.hamburger-btn {
+  border: none !important;
+  padding: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.hamburger-icon {
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.btn-add-goal-mobile {
+  background-color: #b8a9e8;
+  border: none;
+  border-radius: 20px;
+  padding: 0.4rem 1.4rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  font-size: 0.9rem;
+}
+
+.btn-add-goal-mobile:hover {
+  background-color: #a090d8;
+  color: #1a1a2e;
+}
+
+/* Offcanvas */
+.offcanvas-menu {
+  background-color: #16213e;
+  height: auto !important;
+}
+
+.nav-link-offcanvas {
+  color: #ffffff !important;
+  font-size: 1.2rem;
+  padding: 0.6rem 0;
+  font-weight: 500;
+}
+
+.nav-link-offcanvas:hover {
+  color: #61DAFB !important;
+}

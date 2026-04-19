@@ -1,0 +1,41 @@
+.goal-form-container {
+  background-color: transparent;
+  padding: 1rem 0;
+}
+
+.form-label-custom {
+  color: #cccccc;
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.form-input-custom {
+  background-color: #d9d9d9 !important;
+  border: none !important;
+  border-radius: 4px;
+  color: #333333 !important;
+  height: 34px;
+  box-shadow: none !important;
+}
+
+.form-input-custom:focus {
+  background-color: #c8c8c8 !important;
+  box-shadow: none !important;
+}
+
+.btn-add-goal {
+  background-color: #b8a9e8;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 2.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  transition: background-color 0.2s;
+}
+
+.btn-add-goal:hover {
+  background-color: #a090d8;
+  color: #1a1a2e;
+}

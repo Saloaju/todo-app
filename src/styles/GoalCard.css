@@ -1,0 +1,48 @@
+.goal-card {
+  background-color: #a8e6c8;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+}
+
+.goal-card-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #1a1a2e;
+  margin-bottom: 0.1rem;
+}
+
+.goal-card-name {
+  font-size: 0.9rem;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.goal-card-description {
+  font-size: 0.85rem;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.goal-card-due {
+  font-size: 0.85rem;
+  color: #1a1a2e;
+  text-align: center;
+  margin-bottom: 0.8rem;
+}
+
+.btn-remove {
+  background-color: #c8b8f0;
+  border: none;
+  border-radius: 16px;
+  padding: 0.25rem 1.8rem;
+  font-size: 0.85rem;
+  color: #1a1a2e;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.btn-remove:hover {
+  background-color: #b0a0e0;
+  color: #1a1a2e;
+}
